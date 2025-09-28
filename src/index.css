@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: font1;
+  src: url(../public/fonts/Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: font2;
+  src: url(../public/fonts/Poppins/Poppins-Medium.ttf);
+}
+
+
+body{
+  background-color: black;
+}
